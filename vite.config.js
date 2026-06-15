@@ -4,7 +4,7 @@ import { resolve } from 'path'
 
 // GitHub Pages 部署时把下面这行改成你的仓库名
 // 格式: '/你的仓库名/'
-const BASE = '/'
+const BASE = '/university-course-selection/'
 
 export default defineConfig({
   base: BASE,
